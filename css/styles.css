@@ -1,0 +1,726 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 90%;
+    margin: 0 auto;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1em;
+}
+ul{
+    display: flex;
+
+    gap: 2em;
+}
+nav{
+    text-decoration: none;
+}
+li{
+    list-style: none;
+
+    /* text-decoration: none; */
+}
+a{
+    color: black;
+    text-decoration: none;
+    font-size: 1.5em;
+}
+nav ul li a:hover{
+    background-color:  rgb(228, 154, 58);
+}
+
+.header-image{
+    display: flex;
+    gap: 2em;
+}
+#hamburger{
+ display: none;   
+ gap: 0.2em;
+ flex-direction: column;
+}
+.hamburger{
+    background-color: black;
+    width: 2em;
+    height: 0.1em;
+}
+.images{
+    /* background-color: red; */
+    display: flex;
+    gap: 2em;
+    margin-left: 2em;
+}
+#easy-way{
+    font-weight: bold;
+    font-size: 2em;
+}
+h1{
+    font-size: 5.9em;
+}
+#healthy{
+    color: rgb(228, 154, 58);
+}
+.search{
+    display: flex;
+    align-items: center;
+    margin-top: 2em;
+    margin-bottom: 4em;
+    
+    
+    /* background-color: red; */
+}
+#search-form{
+    width: 70%;
+    height: 6em;
+    padding-left: 2em;
+}
+#search-button{
+    color: white;
+    background-color: black;
+    width: 13em;
+    height: 6em;
+    border: none;
+}
+#cutlery{
+    background-color: black;
+    height: 3em;
+    width: 3em;
+    border-radius: 50%;
+    margin-left: 3.5em;
+    margin-top: 1.5em;
+    padding: 10px;
+}
+#cutleries{
+    width: 10em;
+    height: 13em;
+    background-color:  whitesmoke;
+    border-radius: 10px;
+}
+#varieties{
+   width: 10em;
+    height: 13em;
+    background-color: whitesmoke;
+    border-radius: 10px;
+}
+#star{
+   width: 10em;
+    height: 13em;
+    background-color: whitesmoke;
+    border-radius: 10px;
+}
+#reviews{
+    font-weight: bold;
+    text-align: center;
+    margin-top: 1em;
+    
+}
+.hero{
+    display: flex;
+    gap: 6em;
+}
+.hero-image{
+    display:block;
+    flex: 1;
+    
+}
+.hero-content{
+    flex: 1;
+}
+.down{
+display: flex;
+gap: 2em;
+margin-top: 3em;
+}
+#description{
+    font-size:2em ;
+}
+.special-menu{
+    margin-top: 5em;
+}
+#new-menu{
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.5em;
+    color: rgb(228, 154, 58) ;
+}
+h2{
+    text-align: center;
+    margin-top: 1.2em;
+    font-size: 3em;
+}
+#special-menu{
+color:  rgb(228, 154, 58);
+}
+hr{
+    background-color: rgb(228, 154, 58) ;
+    height: 0.3em;
+    margin-bottom: 3em;
+    margin-top: 1em;
+}
+.pizza-menu{
+    display: flex;
+    /* background-color: red; */
+    gap: 3em;
+    margin-top: 2em;
+    font-size: 2em;
+    margin-bottom: 0.5em;
+}
+.pizza-menu div:hover{
+    border-bottom: 3px solid   rgb(228, 154, 58);
+color:  rgb(228, 154, 58);
+}
+#pizza-menu{
+    margin-left: 7.3em;
+}
+
+.chicken-pizza{
+    display: flex;
+    gap: 3em;
+    margin-left: 11em;
+}
+.chicken-pizza-photo{
+    height: 33em;
+    text-align: center;
+    background-color: whitesmoke;
+    
+}
+h5{
+    font-size: 1.5em;
+}
+#Chineese{
+    /* color: rgba(163, 7, 7, 0.021); */
+    margin-top:1em ;
+}
+#prize{
+font-weight: bold;
+margin-top: 1em;
+}
+#add{
+    color: white;
+    background-color: black;
+    width: 20em;
+    height: 3em;
+    margin-top: 1em;
+}
+.view-btn{
+    width: 20%;
+    /* background-color: red; */
+    margin: 2em auto;
+    margin-top: 5em;
+}
+.View{
+    width: 16em;
+    height: 4em;
+    margin-left: 2.1em;
+    color: white;
+    font-size: 1em;
+    background-color:  rgb(228, 154, 58);
+    border: none;
+    border-radius: 5px;
+}
+.aboutus{
+    display: flex;
+    /* gap: 1em; */
+}
+.aboutus-image{
+    flex: 1;
+    background-image: url("../images/why-us.png");
+    background-repeat: no-repeat;
+    background-position: center center;
+    
+}
+.aboutus-content{
+
+
+    flex: 1;
+    /* background-color: blue; */
+}
+#upper-content{
+    margin-bottom: 2em;
+}
+#lower-content{
+    background-color:rgb(209, 204, 204);
+    height: 21em;
+    margin-top: 1em;
+}
+#why-us{
+    font-size: 1.5em;
+    margin-bottom: 1.2em;
+    color: rgb(228, 154, 58) ;
+}
+.why-us{
+    font-size: 2em;
+    margin-bottom: 2em;
+}
+#we{
+    color:  rgb(228, 154, 58);
+}
+.our-values{
+    font-size: 1.5em;
+}
+.why-us-images{
+     background-color: black;
+    height: 4.5em;
+    width: 4.5em;
+    border-radius: 50%;
+    padding: 10px;
+    /* margin-left: 2.3em; */
+    /* margin-top: 1.5em; */
+}
+.aboutus-titles{
+    margin-left: 0em;
+}
+.inner{
+    /* background-color: red; */
+    /* margin-top: 6em; */
+    margin:2em auto ;
+    width: 90%;
+    height: 95%;
+    margin-top: 2em;
+}
+
+.why-us-content{
+    display: flex;
+    align-items: center;
+    gap: 2em;
+    margin-top: 2em;
+    background-color:white;
+    width: 75%;
+    margin-left: 2em;
+    margin-bottom: 2em;
+    /* justify-content: space-between; */
+    /* text-align: center; */
+    /* background-color: red; */
+}
+
+.delivery{
+    /* height: 6em; */
+    /* width:6em; */
+    /* background-color: black; */
+    /* border-radius: 50%; */
+}
+#help{
+    text-align: center;
+    margin-top: 3em;
+    /* background-color: rgb(228, 154, 58) ; */
+    color:  rgb(228, 154, 58);
+    font-weight: bold;
+    font-size: 1.5em;
+    margin-bottom: 2em;
+}
+#support-team{
+    text-align: center;
+}
+h3{
+    /* text-align: center; */
+    font-size: 2em;
+}
+#support{
+    color:  rgb(228, 154, 58);
+    margin-top: 2em;
+}
+.support-content{
+   display: flex; 
+   justify-content: space-between;
+   /* gap: 3em; */
+   width: 70%;
+   margin-left: 13em;
+   /* background-color: red; */
+   
+}
+h6{
+    font-size: 1.5em;
+    margin-top: 0.8em;
+    margin-bottom: 0.8em;
+}
+.contact{
+    text-align: center;
+    background-color: whitesmoke;
+    height: 12em;
+    width: 18em;
+    margin-top: 3em;
+}
+.contact-images{
+    margin-top: 2em;
+}
+.bottom{
+    background-color: black;
+    display: flex;
+    justify-content: space-between;
+    /* height: 20em; */
+    margin-top: 2em;
+    
+}
+.links p a{
+    color: white;
+    margin-top: 5em;
+    font-size: 0.8em;
+}
+.links p a:hover{
+   color:   rgb(228, 154, 58) ;
+}
+.links p{
+    color: white;
+    font-size: 2em;
+}
+#subscribe{
+    color: white;
+    font-size: 2em;
+    /* margin-top: 10em; */
+}
+#bottom{
+    margin-left: 5em;
+    margin-top: 5em;
+
+}
+.subscribe{
+    margin-right: 5em;
+    margin-top: 5em;
+}
+.links{
+    margin-top:5em ;
+}
+#email{
+    display: flex;
+    margin-top: 1.6em;
+}
+#email-address{
+    height: 5em;
+    width: 20em;
+}
+#subscribe-button{
+    width: 7em;
+    background-color:  rgb(228, 154, 58);
+}
+.Quick{
+    /* font-size: 5em; */
+    /* background-color: white; */
+    margin-bottom: 1em;
+    font-size: 0.1em;
+}
+#stay-connected{
+    color: white;
+    margin-top: 1em;
+    margin-bottom: 1em;
+    font-size: 1.5em;
+}
+
+
+/* media query */
+@media (max-width:834px){
+h1{
+    font-size: 2em;
+}
+#hamburger{
+    display: none;
+}
+#easy-way{
+    font-size: 1em;
+}
+#description{
+    font-size: 1em;
+}
+#search-form{
+    height: 3em;
+    /* background-color: red; */
+}
+#search-button{
+    height:3em ;
+    background-color: black;
+}
+.main-image{
+    width: 300px;
+}
+#cutleries{
+        width: 7em;
+    height: 12em;
+}
+#varieties{
+   width: 7em;
+    height: 12em;
+}
+#star{
+   width: 7em;
+    height: 12em;
+}
+#cutlery{
+   margin-left: 2em;
+    margin-top: 1.2em;  
+}
+.images{
+    margin-left: 1em;
+    gap: 0.5em;
+}
+.pizza-types{
+  width: 65px;  
+}
+.pizza-type-one{
+    width: 95px;
+}
+.down{
+    gap: 0.7em;
+}
+#new-menu{
+    font-size: 0.9em;
+}
+h2{
+    font-size: 2em;
+}
+.pizza-menu div{
+    font-size: 0.5em;
+    /* gap: 0.1em; */
+}
+#pizza-menu{
+    margin-left: 1em;
+}
+#chicken-pizza-photo{
+    width: 190px;
+}
+.chicken-pizza{
+       gap: 2em;
+    margin-left: 1em;
+}
+#add{
+    width: 8em;
+}
+.view-btn{
+    /* margin-left: 10em; */
+    /* background-color: red; */
+    width: 30%;
+    margin: 3em auto;
+}
+.View{
+    margin-left: 1em;
+}
+.logo-pizzara{
+    width: 120px;
+}
+#stay-connected{
+    font-size: 1em;
+}
+.social{
+    width: 30px;
+}
+#bottom{
+    margin-left: 1em;
+}
+
+.links p a{
+    font-size: 0.5em;
+}
+.subscribe{
+    margin-left: 1em;
+}
+#subscribe{
+    font-size: 1em;
+}
+#email-address{
+    width: 10em;
+    height: 2em;
+}
+.support-content{
+    margin: 2em auto;
+    width: 90%;
+    gap: 1em;
+}
+h3{
+    font-size: 1.5em;
+}
+#help{
+    font-size: 1em;
+}
+#why-us{
+    font-size: 1em;
+}
+.why-us{
+    font-size: 1.3em;
+}
+.our-values{
+    font-size: 0.9em;
+}
+.aboutus-titles{
+    font-size: 1em;
+}
+.aboutus{
+    gap: 1em;
+}
+.why-us-images{
+     background-color: black;
+    height: 3em;
+    width: 3em;
+    border-radius: 50%;
+}
+.explanation{
+    font-size: 0.7em;
+}
+
+}
+@media (max-width:428px) {
+    .logo-top{
+        width: 150px;
+    }
+    #hamburger{
+        display: flex;
+        margin-bottom: 0.3em;
+    }
+    .main-menu{
+        display: none;
+    }
+  .hero-image{
+    display: none;
+  } 
+  .pizza-menu{
+    flex-direction: column;
+    gap: 0.3em;
+    margin-top: 1.5em;
+  } 
+  #pizza-menu{
+    margin-left: 0;
+  }
+  h2{
+    font-size: 1.8em;
+  }
+  .chicken-pizza{
+    flex-direction: column;
+  }
+  .view-btn{
+    /* background-color: red; */
+    margin-left: 4em;
+  }
+  .support-content{
+    flex-direction: column;
+    margin: 1em auto;
+  }
+  #support-team{
+    font-size: 1.5em;
+  }
+  .bottom{
+    flex-direction: column;
+    text-align: center;
+  }
+  #subscribe{
+    margin-left: 5em;
+  }
+  #email-address{
+    height: 2.5em;
+  }
+  #email{
+    margin-left: 5em;
+    margin-bottom: 1em;
+  }
+  .aboutus{
+    text-align: center;
+  }
+  .aboutus-image{
+    display: none;
+  }
+
+
+}
+@media (max-width:395px){
+    body{
+        /* background-color: red; */
+    }
+  .logo-top{
+        width: 95px;
+    }
+    #description{
+        font-size: 0.7em;
+    }
+    .images{
+        flex-direction: column;
+    }
+    .images{
+    width: 85%;
+    /* background-color: red; */
+    }
+    #cutleries{
+    width: 15em;
+    height: 10em;
+    background-color:  rgb(214, 211, 211);
+    border-radius: 10px;
+    margin-left: 1em;
+    }
+    #varieties{
+   width: 15em;
+    height: 10em;
+    background-color:  rgb(214, 211, 211);
+    border-radius: 10px;
+    margin-left: 1em;
+}
+#star{
+   width: 15em;
+    height: 10em;
+    background-color: rgb(214, 211, 211);
+    border-radius: 10px;
+    margin-left: 1em;
+}
+#subscribe{
+    font-size: 0.85em;
+}
+#cutlery{
+    background-color: black;
+    height: 3em;
+    width: 3em;
+    border-radius: 50%;
+    margin-left: 5.8em;
+    margin-top: 1.5em;
+}   
+}
+
+@media (max-width:375px){
+    .logo-top{
+        width: 95px;
+    }
+    #description{
+        font-size: 0.7em;
+    }
+    .images{
+        flex-direction: column;
+    }
+    .images{
+    width: 85%;
+    /* background-color: red; */
+    }
+    #cutleries{
+    width: 15em;
+    height: 10em;
+    background-color:  rgb(214, 211, 211);
+    border-radius: 10px;
+    margin-left: 1em;
+    }
+    #varieties{
+   width: 15em;
+    height: 10em;
+    background-color:  rgb(214, 211, 211);
+    border-radius: 10px;
+    margin-left: 1em;
+}
+#star{
+   width: 15em;
+    height: 10em;
+    background-color: rgb(214, 211, 211);
+    border-radius: 10px;
+    margin-left: 1em;
+}
+#subscribe{
+    font-size: 0.85em;
+}
+#cutlery{
+    background-color: black;
+    height: 3em;
+    width: 3em;
+    border-radius: 50%;
+    margin-left: 5.8em;
+    margin-top: 1.5em;
+}
+
+    
+
+}
+
