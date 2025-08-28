@@ -26,10 +26,15 @@
 </div>
         
         <div class="header-image">
-            <div><img src="images/shopping-cart.png" alt="cart" width="30px"></div>
-            <div><img src="images/avatar.png" alt="avatar" width="30px"></div>
+            <div>
+                <div class="cart-above"></div>
+            <div><img src="images/shopping-cart.png" alt="cart"  class="cart-icon" width="30px"></div>
+
+</div>
+            <div><img src="images/avatar.png" alt="avatar" class="avatar-photo" width="30px"></div>
         </div>
     </header>
+    <div class="cart"></div>
     
     <section class="hero">
         <div class="hero-content">
@@ -83,22 +88,24 @@
         <div class="container">
         <p id="new-menu">New menu</p>
 <h2><span id="special-menu">Special Menu</span> For You</h2>
+
+
 <div class="pizza-menu">
-    <div id="pizza-menu">Chicken Pizza</div>
-    <div>Pepperoni</div>
-    <div>Margherita</div>
-    <div>Hawaiian</div>
-    <div>Meat Lover's Pizza</div>
+    <div class="select" >Chicken Pizza</div>
+    <div class="select">Pepperoni</div>
+    <div class="select" >Margherita</div>
+    <div class="select" >Hawaiian</div>
+    <div class="select" >Meat Lover's Pizza</div>
 </div>
 <hr>
-<div class="chicken-pizza">
+<div class="chicken-pizza pizza-items">
     <div class="chicken-pizza-photo">
         <img src="images/barbecue-chicken-pizza.png" alt="pizza" id="chicken-pizza-photo" width="400px">
         <div>
             <h5>BBQ Chicken PIzza</h5>
             <p id="Chineese">(Chineese with Shrimp)</p>
             <p id="prize">Ksh. 1500</p>
-            <button id="add">Add to Cart</button>
+            <button class="add one ">Add to Cart</button>
         </div>
     </div>
     <div class="chicken-pizza-photo">
@@ -107,7 +114,7 @@
             <h5>Tandoori Chicken Pizza</h5>
             <p id="Chineese">(Chineese with Shrimp)</p>
             <p id="prize">Ksh. 1500</p>
-            <button id="add">Add to Cart</button>
+            <button class="add two">Add to Cart</button>
         </div>
     </div>
     <div class="chicken-pizza-photo">
@@ -116,10 +123,134 @@
             <h5>Chicken Kebab Pizza</h5>
             <p id="Chineese">(Chineese with Shrimp)</p>
             <p id="prize">Ksh. 1500</p>
-            <button id="add">Add to Cart</button>
+            <button class="add three">Add to Cart</button>
         </div>
     </div>
 </div>
+
+
+
+<div class="pepperoni pizza-items">
+    <div class="chicken-pizza-photo">
+        <img src="images/new-york.jpg" alt="pizza" class="chicken-pizza-photo-2" width="350px">
+        <div>
+            <h5>New York style</h5>
+            <p id="Chineese">(Chineese with Shrimp)</p>
+            <p id="prize">Ksh. 1500</p>
+            <button class="add four ">Add to Cart</button>
+        </div>
+    </div>
+    <div class="chicken-pizza-photo">
+        <img src="images/chicago.jpeg" alt="pizza" class="chicken-pizza-photo-2" width="350px">
+        <div>
+            <h5>Chicago style pizza</h5>
+            <p id="Chineese">(Chineese with Shrimp)</p>
+            <p id="prize">Ksh. 1500</p>
+            <button class="add five">Add to Cart</button>
+        </div>
+    </div>
+    <div class="chicken-pizza-photo">
+        <img src="images/how-can-you-not-like-pepperoni-pizza-v0-5easmubdtaqb1.webp" alt="pizza" class="chicken-pizza-photo-2" width="330px">
+        <div>
+            <h5>Cap and Char pizza</h5>
+            <p id="Chineese">(Chineese with Shrimp)</p>
+            <p id="prize">Ksh. 1500</p>
+            <button class="add six">Add to Cart</button>
+        </div>
+    </div>
+</div>
+
+
+<div class="margherita pizza-items">
+    <div class="chicken-pizza-photo">
+        <img src="images/istockphoto-1423102379-2048x2048.jpg" alt="pizza" class="chicken-pizza-photo-2" width="365px">
+        <div>
+            <h5>Fresh Mozzarella</h5>
+            <p id="Chineese">(Chineese with Shrimp)</p>
+            <p id="prize">Ksh. 1500</p>
+            <button class="add  seven">Add to Cart</button>
+        </div>
+    </div>
+    <div class="chicken-pizza-photo">
+        <img src="images/Mariana_2.webp" alt="pizza" class="chicken-pizza-photo-2" width="350px">
+        <div>
+            <h5>Pizza Marinara</h5>
+            <p id="Chineese">(Chineese with Shrimp)</p>
+            <p id="prize">Ksh. 1500</p>
+            <button class="add eight">Add to Cart</button>
+        </div>
+    </div>
+    <div class="chicken-pizza-photo">
+        <img src="images/traditional.jpg" alt="pizza" class="chicken-pizza-photo-2" width="350px">
+        <div>
+            <h5>Traditional Pizza Margheritta</h5>
+            <p id="Chineese">(Chineese with Shrimp)</p>
+            <p id="prize">Ksh. 1500</p>
+            <button class="add nine">Add to Cart</button>
+        </div>
+    </div>
+</div>
+
+<div class="hawaiian pizza-items">
+    <div class="chicken-pizza-photo">
+        <img src="images/spicy.jpeg" alt="pizza" class="chicken-pizza-photo-2" width="350px">
+        <div>
+            <h5>Spicy Hawaiian Pizza</h5>
+            <p id="Chineese">(Chineese with Shrimp)</p>
+            <p id="prize">Ksh. 1500</p>
+            <button class="add ten">Add to Cart</button>
+        </div>
+    </div>
+    <div class="chicken-pizza-photo">
+        <img src="images/classic.jpg" alt="pizza" class="chicken-pizza-photo-2" width="365px">
+        <div>
+            <h5>Classic Hawaiian Pizza</h5>
+            <p id="Chineese">(Chineese with Shrimp)</p>
+            <p id="prize">Ksh. 1500</p>
+            <button class="add eleven">Add to Cart</button>
+        </div>
+    </div>
+    <div class="chicken-pizza-photo">
+        <img src="images/BBQ.webp" alt="pizza" class="chicken-pizza-photo-2" width="350px">
+        <div>
+            <h5>BBQ Hawaiian Pizza</h5>
+            <p id="Chineese">(Chineese with Shrimp)</p>
+            <p id="prize">Ksh. 1500</p>
+            <button class="add twelve">Add to Cart</button>
+        </div>
+    </div>
+</div>
+
+<div class="meat pizza-items">
+    <div class="chicken-pizza-photo">
+        <img src="images/barbecue-chicken-pizza.png" alt="pizza" class="chicken-pizza-photo-2" width="350px">
+        <div>
+            <h5>Mortedella Pizza</h5>
+            <p id="Chineese">(Chineese with Shrimp)</p>
+            <p id="prize">Ksh. 1500</p>
+            <button class="add thirteen">Add to Cart</button>
+        </div>
+    </div>
+    <div class="chicken-pizza-photo">
+        <img src="images/ground-beef.jpg" alt="pizza" class="chicken-pizza-photo-2" width="350px">
+        <div>
+            <h5>Groundbeef Pizza</h5>
+            <p id="Chineese">(Chineese with Shrimp)</p>
+            <p id="prize">Ksh. 1500</p>
+            <button class="add fourteen">Add to Cart</button>
+        </div>
+    </div>
+    <div class="chicken-pizza-photo">
+        <img src="images/boerewors.webp" alt="pizza" class="chicken-pizza-photo-2" width="350px">
+        <div>
+            <h5>Boerewors Pizza</h5>
+            <p id="Chineese">(Chineese with Shrimp)</p>
+            <p id="prize">Ksh. 1500</p>
+            <button class="add  fifteen">Add to Cart</button>
+        </div>
+    </div>
+</div>
+
 <div>
 </div>
 </div>
@@ -229,6 +360,10 @@
 </div>
 
     </section>
+    <script src="js/script.js">
+
+    </script>
+    <script src="js/cart.js"></script>
 
 </body>
 </html>
