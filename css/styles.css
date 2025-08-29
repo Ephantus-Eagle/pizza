@@ -51,12 +51,17 @@ nav ul li a:hover{
     width: 2em;
     height: 0.1em;
 }
+.quantity{
+    display: flex;
+    height: 1em;
+}
 .cart{
     background-color: #EEA539;
    min-height: 10em;
     /* width: 20em; */
     position: absolute;
     right: 0;
+    width: 0em;
 }
 .cart-above{
     background-color:  #EEA539;
@@ -275,6 +280,11 @@ margin-top: 1em;
 #chicken-pizza-photo{
     margin-top: -4em;
     margin-bottom: -3em;
+}
+
+.main_cart{
+    display: flex;
+    gap: 1em;
 }
 .chicken-pizza-photo-2{
     border-radius: 50%;

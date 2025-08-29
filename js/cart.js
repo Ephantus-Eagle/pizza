@@ -20,6 +20,34 @@ console.log(pizzaName)
 let cartButton=document.querySelectorAll(".add") 
 console.log(cartButton)
 
+function updateCartContainer(){
+    cartContainer.innerHTML=""
+    cartItems.map(function(cartItem){
+const cartProduct=document.createElement("div")
+cartProduct.classList.add("main_cart")
+cartProduct.innerHTML=`
+   <div><img src=${cartItem.image} width="50px" ></div>
+        <div><p>${cartItem.name}</p></div>
+        <div><p>${cartItem.price}</p></div>
+        
+
+        <div class="quantity">
+       <button class="decrement">-</button> 
+        <p> 1 </p>
+        <button class="increment">+</button>
+        </div>
+        
+        <div><p>${cartItem.price}</p></div>
+
+`
+cartContainer.append(cartProduct)
+    }
+)
+
+}
+
+
+
 
 for (let button of cartButton){
 button.addEventListener("click",function(event){
@@ -42,11 +70,28 @@ console.log(pizzaName)
     }
     cartItems.push(pizzaItems)
     console.log(cartItems)
+    updateCartContainer()
     
     }else {
     
         button.style.backgroundColor="black"
         button.textContent="add to cart"
+        const indexToRemove=cartItems.findIndex(function(element){
+            element.name===pizzaName})
+            cartItems.splice(indexToRemove,1)
+            console.log(cartItems)
+        updateCartContainer()    
     }
 })
 }
+
+cartContainer.addEventListener("click",function(event){
+    if(event.target.classList.contains("increment")){
+        // console.log("hello")
+      event.target.previousElementSibling.textContent++
+    }else if(event.target.classList.contains("decrement")){
+        if(event.target.nextElementSibling.textContent >1)
+
+console.log(event.target.nextElementSibling.textContent--)
+    }
+})
